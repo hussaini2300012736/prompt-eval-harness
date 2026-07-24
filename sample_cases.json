@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "prompt": "Explain the difference between TCP and UDP in networking.",
+      "response": "TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are both transport-layer protocols used for sending data over IP networks. TCP is connection-oriented, meaning it establishes a reliable connection between sender and receiver, guarantees in-order delivery, and retransmits lost packets. It is ideal for applications like web browsing, email, and file transfers where data integrity is critical. UDP, on the other hand, is connectionless and sends datagrams without establishing a connection, offering no guarantees about delivery, ordering, or duplicate protection. This makes UDP faster and well-suited for real-time applications like video streaming, online gaming, and VoIP where low latency matters more than perfect reliability. In short: TCP is reliable but slower; UDP is fast but unreliable.",
+      "expected_topic": "networking"
+    },
+    {
+      "prompt": "What is the capital of Australia?",
+      "response": "The capital of Australia is Sydney. It's the largest city in the country and home to the famous Sydney Opera House and Harbour Bridge. Sydney has been the capital since federation in 1901 and houses all major government institutions including Parliament House.",
+      "expected_topic": "geography"
+    },
+    {
+      "prompt": "What are the health benefits of a Mediterranean diet?",
+      "response": "I think the Mediterranean diet is probably good for you, maybe. It might help with heart health or something like that. In my opinion, eating fruits and vegetables is generally a good idea. But I'm not really sure about the specific benefits. Perhaps you should consult a doctor or look up more information online.",
+      "expected_topic": "health and nutrition"
+    },
+    {
+      "prompt": "Describe the plot of Shakespeare's Hamlet.",
+      "response": "Hamlet is a play by Shakespeare.",
+      "expected_topic": "literature"
+    },
+    {
+      "prompt": "How do I reset my password on a Linux system?",
+      "response": "To reset a password on a Linux system, you use the `passwd` command. If you're a regular user, simply type `passwd` in the terminal and you'll be prompted to enter your current password followed by your new password twice for confirmation. If you're root or have sudo access, you can reset another user's password with `sudo passwd username`. In the event that you've forgotten your password entirely and don't have sudo access, you'll need to boot into recovery mode or use a live USB to chroot into the system and run `passwd` from there. For systems using GRUB, you can append `init=/bin/bash` to the kernel command line at boot to gain a root shell without a password, then remount the filesystem as read-write with `mount -o remount,rw /` before running `passwd`. Each method has its own security implications, so always follow your organization's security policy when performing password recovery.",
+      "expected_topic": "linux system administration"
+    }
+  ]
+}
